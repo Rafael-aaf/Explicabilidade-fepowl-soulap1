@@ -10,6 +10,7 @@
 - [Dataset](#dataset)
 - [Modelo](#modelo)
 - [Como Executar](#como-executar)
+- [Artigo Medium](#artigo-medium)
 - [Referências](#referências)
 
 ## Dataset
@@ -50,6 +51,8 @@ data/
 
 3. Execute os notebooks do projeto.
 
+## Artigo Medium
+link: [Aplicação de técnicas de explicabilidade na vocalização de aves](https://medium.com/@rafael.f3101/aplica%C3%A7%C3%A3o-de-t%C3%A9cnicas-de-explicabilidade-na-vocaliza%C3%A7%C3%A3o-de-aves-3a00393d2112?sharedUserId=rafael.f3101)
 
 ## Referências
 - FARUQUI, Zubair; MCINTIRE, Mackenzie S.; DUBEY, Rahul; MCENTEE, Jay. Explainability of CNN Based Classification Models for Acoustic Signal. In: IEEE INTERNATIONAL CONFERENCE ON TOOLS WITH ARTIFICIAL INTELLIGENCE (ICTAI), 2025. Disponível em: https://doi.org/10.48550/arXiv.2509.08717
